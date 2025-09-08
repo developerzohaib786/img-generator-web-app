@@ -28,16 +28,15 @@ export default function Home() {
   };
 
   return (
-    <div className="flex flex-col bg-white min-h-screen">
+    <div className="flex flex-col bg-white h-screen">
       {/* Header Section */}
       <div
         style={{
           backgroundImage: `url('/bg-img.jpg')`,
           backgroundPosition: "center",
           backgroundSize: 'cover',
-          opacity: 0.9,
         }}
-        className="relative w-full bg-black h-120"
+        className="relative w-full bg-black h-full"
       >
         <div className="absolute inset-0 flex flex-col items-center justify-center px-4">
           <h1 className="text-white font-bold text-4xl mb-4">
