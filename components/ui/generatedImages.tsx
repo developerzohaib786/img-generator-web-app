@@ -38,7 +38,7 @@ const GeneratedImages = () => {
               <img
                 src={img}
                 alt={`Generated ${idx + 1}`}
-                className="w-64 h-64 object-cover rounded-lg border"
+                className="w-[90vw] h-[80vh] object-cover rounded-lg border"
               />
               <button
                 className="mt-2 px-3 py-1 bg-blue-600 text-white rounded"
