@@ -26,22 +26,23 @@ const GeneratedImages = () => {
     <div>
       <div className="flex flex-col items-center mt-8">
         <button
-          className="mb-6 px-4 py-2 bg-black text-white rounded"
+          className="mb-6 px-4 py-2 bg-black text-white rounded cursor-pointer"
           onClick={() => router.push("/")}
         >
           ← Back to Home
         </button>
         <h1 className="text-2xl font-bold mb-4">Images</h1>
-        <div className="flex flex-wrap gap-4 justify-center">
+        <div className="flex flex-col gap-8 items-center w-full">
           {images.map((img, idx) => (
-            <div key={idx} className="flex flex-col items-center">
+            <div key={idx} className="flex flex-col items-center w-full">
               <img
                 src={img}
                 alt={`Generated ${idx + 1}`}
-                className="w-64 h-64 object-cover rounded-lg border"
+                style={{ width: "80vw", height: "70vh", objectFit: "cover" }}
+                className="rounded-lg border"
               />
               <button
-                className="mt-2 px-3 py-1 bg-blue-600 text-white rounded"
+                className="mt-2 px-3 py-1 bg-blue-600 text-white rounded cursor-pointer"
                 onClick={() => handleDownload(img, idx)}
               >
                 Download
